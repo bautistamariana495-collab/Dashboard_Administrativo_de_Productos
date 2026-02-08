@@ -46,7 +46,7 @@ if (document.getElementById('cuerpo-tabla')) {
                 <td>${p.category}</td>
                 <td>$${p.price}</td>
                 <td>
-                    <button class="btn-edit" onclick="window.location.href='editar.htm?id=${p.id}'">✏️</button>
+                    <button class="btn-edit" onclick="window.location.href='editar.html?id=${p.id}'">✏️</button>
                     <button class="btn-delete" onclick="eliminar(${p.id}, this)">🗑️</button>
                 </td>
             </tr>
